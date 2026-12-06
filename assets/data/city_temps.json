@@ -69,7 +69,7 @@
     "population": 12294193,
     "lat": 19.42847,
     "lon": -99.12766,
-    "max_temp_yesterday": 22.2
+    "max_temp_yesterday": 22.5
   },
   {
     "name": "Karachi",
@@ -189,7 +189,7 @@
     "population": 7737002,
     "lat": -12.04318,
     "lon": -77.02824,
-    "max_temp_yesterday": 27.7
+    "max_temp_yesterday": 27.9
   },
   {
     "name": "Bogotá",
@@ -293,7 +293,7 @@
     "population": 5231147,
     "lat": -33.86785,
     "lon": 151.20732,
-    "max_temp_yesterday": 26.5
+    "max_temp_yesterday": 26.8
   },
   {
     "name": "Bangkok",
@@ -309,7 +309,7 @@
     "population": 4917750,
     "lat": -37.814,
     "lon": 144.96332,
-    "max_temp_yesterday": 25.5
+    "max_temp_yesterday": 26.0
   },
   {
     "name": "Kano",
@@ -325,7 +325,7 @@
     "population": 4837295,
     "lat": -33.45694,
     "lon": -70.64827,
-    "max_temp_yesterday": 25.8
+    "max_temp_yesterday": 26.6
   },
   {
     "name": "Cape Town",
@@ -525,7 +525,7 @@
     "population": 2891082,
     "lat": -34.61315,
     "lon": -58.37723,
-    "max_temp_yesterday": 30.6
+    "max_temp_yesterday": 30.5
   },
   {
     "name": "Surabaya",
@@ -549,7 +549,7 @@
     "population": 2781641,
     "lat": -0.22985,
     "lon": -78.52495,
-    "max_temp_yesterday": 16.1
+    "max_temp_yesterday": 16.2
   },
   {
     "name": "Luanda",
@@ -573,7 +573,7 @@
     "population": 2753862,
     "lat": 34.69379,
     "lon": 135.50107,
-    "max_temp_yesterday": 20.2
+    "max_temp_yesterday": 18.6
   },
   {
     "name": "Brooklyn",
@@ -589,7 +589,7 @@
     "population": 2723665,
     "lat": -2.19616,
     "lon": -79.88621,
-    "max_temp_yesterday": 31.2
+    "max_temp_yesterday": 31.3
   },
   {
     "name": "Belo Horizonte",
@@ -669,7 +669,7 @@
     "population": 2392877,
     "lat": 3.43722,
     "lon": -76.5225,
-    "max_temp_yesterday": 27.3
+    "max_temp_yesterday": 27.2
   },
   {
     "name": "Algiers",
@@ -789,7 +789,7 @@
     "population": 1999979,
     "lat": 6.25184,
     "lon": -75.56359,
-    "max_temp_yesterday": 25.6
+    "max_temp_yesterday": 25.9
   },
   {
     "name": "Brazzaville",
