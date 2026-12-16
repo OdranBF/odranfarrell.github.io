@@ -5,7 +5,7 @@
     "population": 22315474,
     "lat": 31.22222,
     "lon": 121.45806,
-    "max_temp_yesterday": 5.3
+    "max_temp_yesterday": 5.2
   },
   {
     "name": "Beijing",
@@ -13,7 +13,7 @@
     "population": 18960744,
     "lat": 39.9075,
     "lon": 116.39723,
-    "max_temp_yesterday": -3.0
+    "max_temp_yesterday": -3.1
   },
   {
     "name": "Shenzhen",
@@ -21,7 +21,7 @@
     "population": 17494398,
     "lat": 22.54554,
     "lon": 114.0683,
-    "max_temp_yesterday": 22.0
+    "max_temp_yesterday": 22.5
   },
   {
     "name": "Kinshasa",
@@ -37,7 +37,7 @@
     "population": 15388000,
     "lat": 6.45407,
     "lon": 3.39467,
-    "max_temp_yesterday": 33.2
+    "max_temp_yesterday": 33.1
   },
   {
     "name": "Istanbul",
@@ -53,7 +53,7 @@
     "population": 12691836,
     "lat": 19.07283,
     "lon": 72.88261,
-    "max_temp_yesterday": 32.1
+    "max_temp_yesterday": 32.2
   },
   {
     "name": "São Paulo",
@@ -61,7 +61,7 @@
     "population": 12400232,
     "lat": -23.5475,
     "lon": -46.63611,
-    "max_temp_yesterday": 32.0
+    "max_temp_yesterday": 32.3
   },
   {
     "name": "Mexico City",
@@ -85,7 +85,7 @@
     "population": 10927986,
     "lat": 28.65195,
     "lon": 77.23149,
-    "max_temp_yesterday": 19.2
+    "max_temp_yesterday": 19.1
   },
   {
     "name": "Moscow",
@@ -101,7 +101,7 @@
     "population": 10356500,
     "lat": 23.7104,
     "lon": 90.40744,
-    "max_temp_yesterday": 22.0
+    "max_temp_yesterday": 21.9
   },
   {
     "name": "Seoul",
@@ -149,7 +149,7 @@
     "population": 8540121,
     "lat": -6.21462,
     "lon": 106.84513,
-    "max_temp_yesterday": 31.1
+    "max_temp_yesterday": 31.0
   },
   {
     "name": "Bengaluru",
@@ -157,7 +157,7 @@
     "population": 8443675,
     "lat": 12.97194,
     "lon": 77.59369,
-    "max_temp_yesterday": 30.2
+    "max_temp_yesterday": 30.1
   },
   {
     "name": "Tokyo",
@@ -181,7 +181,7 @@
     "population": 7871900,
     "lat": 25.04776,
     "lon": 121.53185,
-    "max_temp_yesterday": 19.4
+    "max_temp_yesterday": 19.7
   },
   {
     "name": "Lima",
@@ -189,7 +189,7 @@
     "population": 7737002,
     "lat": -12.04318,
     "lon": -77.02824,
-    "max_temp_yesterday": 28.2
+    "max_temp_yesterday": 27.9
   },
   {
     "name": "Bogotá",
@@ -261,7 +261,7 @@
     "population": 5635127,
     "lat": -26.20227,
     "lon": 28.04363,
-    "max_temp_yesterday": 22.4
+    "max_temp_yesterday": 21.9
   },
   {
     "name": "Dar es Salaam",
@@ -269,7 +269,7 @@
     "population": 5383728,
     "lat": -6.82349,
     "lon": 39.26951,
-    "max_temp_yesterday": 30.5
+    "max_temp_yesterday": 30.6
   },
   {
     "name": "Saint Petersburg",
@@ -293,7 +293,7 @@
     "population": 5231147,
     "lat": -33.86785,
     "lon": 151.20732,
-    "max_temp_yesterday": 32.3
+    "max_temp_yesterday": 32.1
   },
   {
     "name": "Bangkok",
@@ -309,7 +309,7 @@
     "population": 4917750,
     "lat": -37.814,
     "lon": 144.96332,
-    "max_temp_yesterday": 21.9
+    "max_temp_yesterday": 22.0
   },
   {
     "name": "Kano",
@@ -317,7 +317,7 @@
     "population": 4910000,
     "lat": 12.00012,
     "lon": 8.51672,
-    "max_temp_yesterday": 28.6
+    "max_temp_yesterday": 28.5
   },
   {
     "name": "Santiago",
@@ -325,7 +325,7 @@
     "population": 4837295,
     "lat": -33.45694,
     "lon": -70.64827,
-    "max_temp_yesterday": 30.9
+    "max_temp_yesterday": 31.0
   },
   {
     "name": "Cape Town",
@@ -349,7 +349,7 @@
     "population": 4477638,
     "lat": 16.80528,
     "lon": 96.15611,
-    "max_temp_yesterday": 32.1
+    "max_temp_yesterday": 32.0
   },
   {
     "name": "Kabul",
@@ -365,7 +365,7 @@
     "population": 4397073,
     "lat": -1.28333,
     "lon": 36.81667,
-    "max_temp_yesterday": 27.6
+    "max_temp_yesterday": 27.4
   },
   {
     "name": "Giza",
@@ -381,7 +381,7 @@
     "population": 4227569,
     "lat": 12.65,
     "lon": -8.0,
-    "max_temp_yesterday": 32.9
+    "max_temp_yesterday": 33.1
   },
   {
     "name": "Riyadh",
@@ -397,7 +397,7 @@
     "population": 3920222,
     "lat": 22.3384,
     "lon": 91.83168,
-    "max_temp_yesterday": 24.3
+    "max_temp_yesterday": 24.1
   },
   {
     "name": "Los Angeles",
@@ -413,7 +413,7 @@
     "population": 3860000,
     "lat": 9.02497,
     "lon": 38.74689,
-    "max_temp_yesterday": 24.3
+    "max_temp_yesterday": 24.7
   },
   {
     "name": "Yokohama",
@@ -525,7 +525,7 @@
     "population": 2891082,
     "lat": -34.61315,
     "lon": -58.37723,
-    "max_temp_yesterday": 27.5
+    "max_temp_yesterday": 27.4
   },
   {
     "name": "Surabaya",
@@ -533,7 +533,7 @@
     "population": 2874314,
     "lat": -7.24917,
     "lon": 112.75083,
-    "max_temp_yesterday": 31.8
+    "max_temp_yesterday": 31.7
   },
   {
     "name": "Kyiv",
@@ -565,7 +565,7 @@
     "population": 2761720,
     "lat": 14.6488,
     "lon": 121.0509,
-    "max_temp_yesterday": 33.0
+    "max_temp_yesterday": 32.8
   },
   {
     "name": "Osaka",
@@ -597,7 +597,7 @@
     "population": 2721564,
     "lat": -19.92083,
     "lon": -43.93778,
-    "max_temp_yesterday": 32.4
+    "max_temp_yesterday": 32.8
   },
   {
     "name": "Dakar",
@@ -629,7 +629,7 @@
     "population": 2582007,
     "lat": -27.46794,
     "lon": 153.02809,
-    "max_temp_yesterday": 32.5
+    "max_temp_yesterday": 32.6
   },
   {
     "name": "Bekasi",
@@ -637,7 +637,7 @@
     "population": 2564940,
     "lat": -6.2349,
     "lon": 106.9896,
-    "max_temp_yesterday": 31.5
+    "max_temp_yesterday": 31.4
   },
   {
     "name": "Kumasi",
@@ -701,7 +701,7 @@
     "population": 2303100,
     "lat": 22.31667,
     "lon": 114.18333,
-    "max_temp_yesterday": 21.1
+    "max_temp_yesterday": 21.4
   },
   {
     "name": "Maracaibo",
@@ -709,7 +709,7 @@
     "population": 2225000,
     "lat": 10.66663,
     "lon": -71.61245,
-    "max_temp_yesterday": 34.8
+    "max_temp_yesterday": 34.7
   },
   {
     "name": "Lubumbashi",
@@ -717,7 +717,7 @@
     "population": 2221925,
     "lat": -11.66089,
     "lon": 27.47938,
-    "max_temp_yesterday": 25.1
+    "max_temp_yesterday": 25.0
   },
   {
     "name": "Santo Domingo",
@@ -749,7 +749,7 @@
     "population": 2101332,
     "lat": -6.13603,
     "lon": 23.58979,
-    "max_temp_yesterday": 35.0
+    "max_temp_yesterday": 34.9
   },
   {
     "name": "Aleppo",
